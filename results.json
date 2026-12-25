@@ -1,0 +1,169 @@
+{
+  "env": {
+    "python": "3.11.1",
+    "pandas": "3.1.0",
+    "numpy": "2.3.5",
+    "sklearn": "1.9.1"
+  },
+  "source": "HuggingFace: Taykhoom/lentimpra-enhancer-activity (Agarwal et al. 2025 Nature 公开数据整理版)",
+  "activity": {
+    "per_cell": {
+      "hepg2": {
+        "n_active": 32297,
+        "n_total": 72549,
+        "ratio_pct": 44.52,
+        "n_missing_label": 13126
+      },
+      "k562": {
+        "n_active": 43762,
+        "n_total": 113386,
+        "ratio_pct": 38.6,
+        "n_missing_label": 8754
+      },
+      "wtc11": {
+        "n_active": 8610,
+        "n_total": 28129,
+        "ratio_pct": 30.61,
+        "n_missing_label": 9792
+      }
+    },
+    "merged": {
+      "n_active": 84669,
+      "n_total": 214064,
+      "ratio_pct": 39.55
+    },
+    "paper_reported_pct": 41.7,
+    "deviation_pp": -2.15
+  },
+  "raw_stats": {
+    "hepg2": {
+      "rows_all": 164307,
+      "rows_forward": 85675,
+      "unique_elements": 85675
+    },
+    "k562": {
+      "rows_all": 243780,
+      "rows_forward": 122140,
+      "unique_elements": 122140
+    },
+    "wtc11": {
+      "rows_all": 75542,
+      "rows_forward": 37921,
+      "unique_elements": 37921
+    }
+  },
+  "correlation": {
+    "promoter": {
+      "HepG2-K562": {
+        "pearson_r": 0.8471,
+        "spearman_r": 0.8331,
+        "n_pairs": 2311,
+        "p_value": 0.0
+      },
+      "HepG2-WTC11": {
+        "pearson_r": 0.7725,
+        "spearman_r": 0.758,
+        "n_pairs": 2312,
+        "p_value": 0.0
+      },
+      "K562-WTC11": {
+        "pearson_r": 0.8602,
+        "spearman_r": 0.8476,
+        "n_pairs": 2311,
+        "p_value": 0.0
+      }
+    },
+    "enhancer": {
+      "HepG2-K562": {
+        "pearson_r": 0.6072,
+        "spearman_r": 0.5785,
+        "n_pairs": 54001,
+        "p_value": 0.0
+      },
+      "HepG2-WTC11": {
+        "pearson_r": 0.4734,
+        "spearman_r": 0.4454,
+        "n_pairs": 54000,
+        "p_value": 0.0
+      },
+      "K562-WTC11": {
+        "pearson_r": 0.5606,
+        "spearman_r": 0.5262,
+        "n_pairs": 54000,
+        "p_value": 0.0
+      }
+    }
+  },
+  "correlation_paper": {
+    "promoter_mean_r": 0.82,
+    "enhancer_range": "0.32-0.65 (依来源细胞系)",
+    "note": "原论文: mean Pearson r=0.82 (promoters); enhancers 0.32-0.65"
+  },
+  "cluster": {
+    "n_samples": 56842,
+    "k_values": {
+      "2": {
+        "silhouette": 0.4753,
+        "inertia": 93346.0
+      },
+      "3": {
+        "silhouette": 0.3306,
+        "inertia": 69976.4
+      },
+      "4": {
+        "silhouette": 0.3305,
+        "inertia": 59306.8
+      },
+      "5": {
+        "silhouette": 0.2955,
+        "inertia": 51402.9
+      },
+      "6": {
+        "silhouette": 0.2846,
+        "inertia": 44510.9
+      },
+      "7": {
+        "silhouette": 0.2725,
+        "inertia": 40248.1
+      },
+      "8": {
+        "silhouette": 0.2704,
+        "inertia": 36810.1
+      }
+    },
+    "best_k": 2,
+    "profiles": {
+      "0": {
+        "n": 43354,
+        "pct": 76.3,
+        "mean_log2_by_cell": {
+          "HepG2": -0.462,
+          "K562": -0.503,
+          "WTC11": -0.937
+        },
+        "std_log2_by_cell": {
+          "HepG2": 0.539,
+          "K562": 0.475,
+          "WTC11": 0.595
+        }
+      },
+      "1": {
+        "n": 13488,
+        "pct": 23.7,
+        "mean_log2_by_cell": {
+          "HepG2": 0.671,
+          "K562": 0.773,
+          "WTC11": 0.682
+        },
+        "std_log2_by_cell": {
+          "HepG2": 0.638,
+          "K562": 0.708,
+          "WTC11": 1.218
+        }
+      }
+    }
+  },
+  "motif_feasible": {
+    "n_with_sequence": 59852
+  }
+}
