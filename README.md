@@ -4,18 +4,13 @@
 
 本仓库对 Agarwal et al. (*Nature*, 2025) 的 lentiMPRA 核心数值结论进行独立复现，并用 K-Means 聚类做拓展分析。所有数值均由本仓库代码在公开数据上实际运行生成。
 
-## 数据来源
+## ## 数据来源
 
-本仓库不包含原始数据（体积约 80 MB），请按下列地址获取：
+本仓库不包含原始数据（体积约 80 MB），数据来源与处理脚本如下：
 
-- 原始论文：Agarwal V, Inoue F, Schubach M, et al. *Massively parallel characterization of transcriptional regulatory elements*. Nature, 2025, 639: 411–420. <https://www.nature.com/articles/s41586-024-08430-9>
-- 实际使用的整理版数据集（4 个 parquet）：<https://huggingface.co/datasets/Taykhoom/lentimpra-enhancer-activity>
-  - `lentimpra-hepg2.parquet`、`lentimpra-k562.parquet`、`lentimpra-wtc11.parquet`（large-scale 三细胞系）
-  - `lentimpra-joint.parquet`（joint 库，同一批元件在三细胞系共同测试）
-- 官方原始数据：ENCODE 门户 <https://www.encodeproject.org/>（实验编号见论文 2.1 节）
-- 数据重建脚本：<https://github.com/TaykhoomDalal/LentiMPRA-Enhancer-Processing>
+- 原始论文：Agarwal V, Inoue F, Schubach M, et al. *Massively parallel characterization of transcriptional regulatory elements*. Nature, 2025, 639: 411–420. PubMed 入口：https://pubmed.ncbi.nlm.nih.gov/39814889/
+- 整理版数据集（4 个 parquet）：Taykhoom/lentimpra-enhancer-activity（HuggingFace，部分网络环境需登录）；对应处理脚本与字段说明：https://github.com/TaykhoomDalal/LentiMPRA-Enhancer-Processing
 
-将下载的 4 个 parquet 放入 `data/` 目录（或设置环境变量 `LENTIMPRA_DATA` 指向数据目录）。
 
 ## 目录结构
 
